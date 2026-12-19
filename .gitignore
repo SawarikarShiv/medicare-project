@@ -4,23 +4,3 @@ dist/
 build/
 .DS_Store
 
-
-src/
-├── assets/
-├── components/
-│   ├── Sidebar.jsx
-│   └── Navbar.jsx
-├── pages/
-│   ├── Dashboard.jsx
-│   ├── Medicines.jsx
-│   ├── Categories.jsx
-│   ├── Inventory.jsx
-│   ├── Customers.jsx
-│   ├── Suppliers.jsx
-│   ├── Prescriptions.jsx
-│   ├── Orders.jsx
-│   └── Reports.jsx
-├── services/
-├── context/
-├── App.jsx
-└── main.jsx
